@@ -1,5 +1,12 @@
-# Zach's Portfolio (WIP)
+# Zach Bernas — Portfolio
 
-The website shows a lot of my skills, and I'm currently implementing the rest of my projects into the website as well. 
+My developer portfolio, built on the [Simplefolio](https://github.com/cobiwave/simplefolio) template (Vite + Tailwind CSS + GSAP).
 
-## You can access my website at: https://zakattak0.github.io/Zach_Portfolio
+Live site: https://zakattak0.github.io/Zach_Portfolio
+
+## Commands
+
+- `npm install` — install dependencies
+- `npm run dev` — local dev server
+- `npm run build` — production build into `dist/`
+- `npm run deploy` — build and publish `dist/` to GitHub Pages (`gh-pages` branch)

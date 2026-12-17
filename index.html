@@ -1,0 +1,441 @@
+<!--
+  Hello!
+  -
+  Simplefolio is a clean and responsive portfolio template for Developers!
+  Created by Jacobo Martinez.
+  -
+  Github Repo: https://github.com/cobiwave/simplefolio/
+  Readme: https://github.com/cobiwave/simplefolio/README.md
+  -
+  For business & inquires, contact me -> jacobojavier98@gmail.com
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="/src/assets/apple-touch-icon.png" />
+
+    <!-- Todo: put here your site title -->
+    <title>Zach Bernas | Developer</title>
+    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
+    <meta
+      name="keywords"
+      content="zakattak0, Zachary Bernas, Zach Bernas, software engineer, data science, python, java, react, power bi, uva"
+    />
+    <!-- Todo: improve your SEO by adding a small description of you -->
+    <meta
+      name="description"
+      content="Zach Bernas | Aspiring software engineer and data scientist at the University of Virginia"
+    />
+
+    <!-- Marks that JS is available, so reveal animations can hide content before they run -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+
+  <!-- Todo: read the following HTML Todos to create your stunning portfolio website -->
+  <body class="bg-paper font-sans text-ink antialiased md:text-lg" id="top">
+    <!-- **** Hero Section **** -->
+    <section
+      id="hero"
+      class="flex min-h-svh items-center px-6 py-20 md:px-10 lg:px-16"
+    >
+      <div
+        class="mx-auto w-full max-w-7xl text-center md:text-left"
+        data-reveal-group
+      >
+        <!-- Todo: put your name and title here -->
+        <h1
+          class="mb-10 text-display font-bold tracking-[-0.02em]"
+          data-reveal="hero-title"
+        >
+          I'm Zach Bernas
+        </h1>
+        <p data-reveal="hero-cta">
+          <a class="btn btn-brand text-lg" href="#about">About me</a>
+        </p>
+      </div>
+    </section>
+    <!-- /END Hero Section -->
+
+    <!-- **** About Section **** -->
+    <section id="about" class="px-6 py-24 md:px-10 lg:px-16 lg:py-40">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(01)</span> About me
+          </h2>
+          <!-- Todo: one sentence that sums you up -->
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            Computer science student at UVA who builds backends, games and
+            AI-powered tools, and turns data into something people can see.
+          </p>
+        </div>
+
+        <div
+          class="mt-16 grid gap-10 md:grid-cols-12 md:gap-8 lg:mt-24"
+          data-reveal-group
+        >
+          <!-- Todo: your photo, 4:5 portrait (e.g. 1200 × 1500 px) -->
+          <div
+            class="overflow-hidden bg-placeholder md:col-span-5 lg:col-span-4 lg:col-start-4"
+            data-reveal="about-image"
+          >
+            <img
+              class="aspect-4/5 w-full object-cover"
+              src="/src/assets/zach.jpg"
+              alt="Zach Bernas smiling on a beach in a navy blazer"
+              width="1200"
+              height="1500"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="flex flex-col items-start gap-6 md:col-span-7 md:self-end lg:col-span-4 lg:col-start-9"
+            data-reveal="about-text"
+          >
+            <p class="text-muted">
+              I'm a computer science student at the University of Virginia. I
+              love backend work, data, and AI integration.
+            </p>
+            <p class="text-muted">
+              Outside of class I make games and dig into sports and financial
+              analytics, building things that bring the numbers to life.
+            </p>
+            <a
+              class="btn btn-brand mt-2"
+              href="assets/resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END About Section -->
+
+    <!-- **** Projects Section **** -->
+    <section id="projects" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl border-t border-line pt-24 lg:pt-40">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(02)</span> Projects
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            A selection of recent work, from idea to deploy.
+          </p>
+        </div>
+
+        <div class="mt-16 space-y-24 lg:mt-24 lg:space-y-40">
+          <!-- Notice: each <article> is a project -->
+          <article
+            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
+            data-reveal-group
+          >
+            <!-- Todo: project screenshot, 16:10 (e.g. 1600 × 1000 px or larger) -->
+            <div
+              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
+              data-reveal="project-image"
+            >
+              <img
+                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
+                src="/src/assets/projects/koral.jpg"
+                width="1366"
+                height="768"
+                alt="Koral student home: today's review, the class reef, coins and assigned games"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
+              data-reveal="project-text"
+            >
+              <p class="text-caption text-muted uppercase">2026</p>
+              <h3 class="text-3xl/tight font-medium tracking-tight">Koral</h3>
+              <p class="text-muted">
+                A web app, built with a 3-person team, that lets teachers turn
+                worksheets into learning games for 3rd-5th grade arithmetic and
+                grammar. I built an LLM-powered feature that pulls questions out
+                of uploaded worksheets, and the Supabase backend and data
+                storage behind it.
+              </p>
+              <!-- Todo: the tools you used -->
+              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Phaser</li>
+                <li>Supabase</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <!-- Todo: add "See Live" / "Source Code" links when Koral is public -->
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Notice: each <article> is a project -->
+          <article
+            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
+            data-reveal-group
+          >
+            <a
+              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
+              href="https://github.com/zakattak0/Crowns"
+              target="_blank"
+              rel="noreferrer"
+              data-reveal="project-image"
+            >
+              <img
+                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
+                src="/src/assets/projects/crowns.jpg"
+                width="1600"
+                height="1000"
+                alt="Crowns start screen: choose a map of Europe, the United States or Japan over a hand-drawn medieval map"
+                loading="lazy"
+              />
+            </a>
+            <div
+              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
+              data-reveal="project-text"
+            >
+              <p class="text-caption text-muted uppercase">
+                2026 · In development
+              </p>
+              <h3 class="text-3xl/tight font-medium tracking-tight">Crowns</h3>
+              <p class="text-muted">
+                A single-player medieval strategy game in the browser, played in
+                pausable real time. You take one county and grow it into a
+                kingdom against AI rival crowns who play by the same rules. Real
+                maps of Europe, the US and Japan are carved into hundreds of
+                counties by an offline pipeline, and the simulation runs in a
+                Web Worker.
+              </p>
+              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>PixiJS</li>
+                <li>Web Workers</li>
+              </ul>
+              <div class="mt-4 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/zakattak0/Crowns"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project -->
+
+          <!-- Notice: each <article> is a project -->
+          <article
+            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
+            data-reveal-group
+          >
+            <a
+              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
+              href="https://zakattak0.github.io/stockmarket-tracker/"
+              target="_blank"
+              rel="noreferrer"
+              data-reveal="project-image"
+            >
+              <img
+                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
+                src="/src/assets/projects/stockcheck.jpg"
+                width="1600"
+                height="1000"
+                alt="StockCheck watchlist showing live prices for META, AAPL and GOOGL"
+                loading="lazy"
+              />
+            </a>
+            <div
+              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
+              data-reveal="project-text"
+            >
+              <p class="text-caption text-muted uppercase">
+                2026 · In development
+              </p>
+              <h3 class="text-3xl/tight font-medium tracking-tight">
+                StockCheck
+              </h3>
+              <p class="text-muted">
+                A real-time stock dashboard. Build a watchlist and see prices
+                and daily moves update live, streamed from the Finnhub API over
+                WebSockets. Next up: a News &amp; Signals page that uses AI to
+                read market headlines and suggest buy, hold or sell, to help
+                investors decide where to put their money.
+              </p>
+              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>WebSockets</li>
+                <li>Finnhub API</li>
+              </ul>
+              <div class="mt-4 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://zakattak0.github.io/stockmarket-tracker/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >See Live</a
+                >
+                <a
+                  class="link-underline font-medium"
+                  href="https://github.com/zakattak0/stockmarket-tracker"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Source Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project -->
+        </div>
+      </div>
+    </section>
+    <!-- /END Projects Section -->
+
+    <!-- **** Contact Section **** -->
+    <section
+      id="contact"
+      class="on-dark bg-ink px-6 py-24 text-paper md:px-10 lg:px-16 lg:py-40"
+    >
+      <div
+        class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-12 lg:gap-8"
+        data-reveal-group
+      >
+        <h2
+          class="text-caption uppercase lg:col-span-3"
+          data-reveal="section-label"
+        >
+          <span class="text-paper/60">(03)</span> Contact
+        </h2>
+        <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+          Contact me.
+        </p>
+        <div
+          class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 lg:col-span-9 lg:col-start-4"
+          data-reveal="contact-cta"
+        >
+          <!-- Copies the email to the clipboard (src/scripts/copyEmail.js) -->
+          <button
+            type="button"
+            class="btn btn-light cursor-pointer text-lg"
+            data-copy-email="zbernas757@gmail.com"
+          >
+            Copy my email
+          </button>
+          <span class="text-paper/60" data-copy-status role="status"
+            >zbernas757@gmail.com</span
+          >
+        </div>
+      </div>
+    </section>
+    <!-- /END Contact Section -->
+
+    <!-- **** Footer Section **** -->
+    <!-- Icons: Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0) -->
+    <footer class="on-dark bg-ink px-6 pb-10 text-paper md:px-10 lg:px-16">
+      <div
+        class="mx-auto flex max-w-7xl flex-col gap-8 border-t border-paper/15 pt-8 md:flex-row md:items-center md:justify-between"
+      >
+        <!-- Notice: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
+        <p class="text-sm text-paper/60">
+          © 2026 Zach Bernas. Template by
+          <a
+            class="link-underline text-paper"
+            href="https://github.com/cobiwave"
+            target="_blank"
+            rel="noreferrer"
+            >Jacobo Martínez</a
+          >
+        </p>
+
+        <div class="flex items-center gap-2">
+          <!-- Todo: put your social profile links in each href -->
+          <ul class="flex gap-1">
+            <li>
+              <a
+                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
+                href="https://www.linkedin.com/in/zachary-bernas-667077313/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  class="size-5"
+                  viewBox="0 0 448 512"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
+                href="https://github.com/zakattak0"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+              >
+                <svg
+                  class="size-5"
+                  viewBox="0 0 512 512"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+          <a
+            class="flex size-11 items-center justify-center rounded-full border border-paper/15 transition-colors hover:border-paper"
+            href="#top"
+            aria-label="Back to top"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 448 512"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M201.4 105.4c12.5-12.5 32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 173.3 54.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l192-192z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- /END Footer Section -->
+  </body>
+</html>
